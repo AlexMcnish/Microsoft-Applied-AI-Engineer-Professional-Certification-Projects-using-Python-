@@ -1,0 +1,2 @@
+# Microsoft-Applied-AI-Engineer-Professional-Certification-Projects-using-Python-
+Microsoft Applied AI Engineering projects covering Python development, applied data science, machine learning, and deep learning using frameworks such as PyTorch and Keras. It includes specialisations in generative AI and NLP, alongside real-world industry projects and a capstone applying AI solutions to business problems.
